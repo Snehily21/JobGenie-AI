@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+openai
+python-dotenv
+serpapi
+streamlit
+requests
+beautifulsoup4
