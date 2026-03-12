@@ -123,8 +123,9 @@ http://localhost:3000
 Run AI Job Hunter
 Copy code
 
-POST /run-ai-job-hunter
-Upload a resume and receive:
+#POST /run-ai-job-hunter
+
+#Upload a resume and receive:
 • Extracted Skills
 • Detected Role
 • Top Job Matches
@@ -132,23 +133,30 @@ Upload a resume and receive:
 • Match Explanation
 • Recruiter Links
 • Resume Optimization Insights
-📈 Future Improvements
+
+#📈 Future Improvements
 • spaCy based skill extraction
 • Embedding based skill matching using sentence-transformers
 • FAISS vector similarity search
 • Resume scoring system
 • Learning path generation for missing skills
 • Full SaaS platform deployment
-⚠️ Note
+
+
+#⚠️ Note
 This repository contains the demonstration version of JobGenie AI.
 The full platform is being developed into a production-grade AI SaaS system.
-👨‍💻 Author
+
+
+#👨‍💻 Author
 Snehil Yadav
 Machine Learning Engineer focused on:
 • Generative AI
 • RAG Systems
 • AI Agents
 • Production AI Applications
-GitHub
+
+
+#GitHub
 https://github.com/Snehil21⁠�
-⭐ If you found this project useful, consider giving it a star!
+#⭐ If you found this project useful, consider giving it a star!
