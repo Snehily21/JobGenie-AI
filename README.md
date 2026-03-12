@@ -22,21 +22,8 @@ AI-powered platform that analyzes resumes, discovers relevant jobs, detects miss
 • Resume Tailoring  
 • Recruiter Discovery  
 
----
 
-# 🖼 Demo
 
-<p align="center">
-<img src="./assets/ui.png" width="850"/>
-</p>
-
----
-
-# 🏗 Architecture
-
-<p align="center">
-<img src="./assets/architecture.png" width="850"/>
-</p>
 
 ---
 
@@ -103,25 +90,31 @@ frontend └ Next.js application
 git clone https://github.com/Snehil21/jobgenie-ai
 cd jobgenie-ai
 
+---
+
 #Backend Setup
 
 pip install -r requirements.txt
 uvicorn main:app --reload
 Backend will run at:
-Copy code
-
 http://127.0.0.1:8000
+
+---
+
 #Frontend Setup
 
 cd frontend
 npm install
 npm run dev
 
-#Frontend will run at:
-http://localhost:3000
+Frontend will run at:
+http://localhost:
+
+---
+
 🔌 API Endpoint
 Run AI Job Hunter
-Copy code
+
 
 #POST /run-ai-job-hunter
 
@@ -134,6 +127,8 @@ Copy code
 • Recruiter Links
 • Resume Optimization Insights
 
+---
+
 #📈 Future Improvements
 • spaCy based skill extraction
 • Embedding based skill matching using sentence-transformers
@@ -142,11 +137,13 @@ Copy code
 • Learning path generation for missing skills
 • Full SaaS platform deployment
 
+---
 
 #⚠️ Note
 This repository contains the demonstration version of JobGenie AI.
 The full platform is being developed into a production-grade AI SaaS system.
 
+---
 
 #👨‍💻 Author
 Snehil Yadav
@@ -156,7 +153,11 @@ Machine Learning Engineer focused on:
 • AI Agents
 • Production AI Applications
 
+---
 
 #GitHub
 https://github.com/Snehil21⁠�
+
+---
+
 #⭐ If you found this project useful, consider giving it a star!
